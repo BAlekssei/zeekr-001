@@ -26,8 +26,8 @@ def verify(original, patched, spec):
     offset, old_data_offset, old_data_size, before = read_literals(original)
     new_offset, data_offset, data_size, after = read_literals(patched)
     expected = {item['index']: item for item in spec['strings']}
-    if len(expected) != len(spec['strings']) or len(expected) != 4:
-        raise ValueError('Expected four distinct camping display literals')
+    if len(expected) != len(spec['strings']):
+        raise ValueError('Duplicate IL2CPP display literal index')
     if new_offset != offset or len(before) != len(after):
         raise ValueError('IL2CPP literal indices/count changed')
     for index, (old, new) in enumerate(zip(before, after)):
@@ -74,5 +74,5 @@ def translate(original, spec):
     result.extend(pool)
     patched = bytes(result)
     verify(original, patched, spec)
-    print(f'IL2CPP: {len(spec["strings"])} camping display literals translated; all indices and other metadata preserved')
+    print(f'IL2CPP: {len(spec["strings"])} display literals translated; all indices and other metadata preserved')
     return patched

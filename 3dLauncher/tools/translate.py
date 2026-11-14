@@ -141,9 +141,14 @@ def patch_prefab(data, fields, translations, layouts):
         require(obj.type.name == 'RectTransform', 'Expected caption RectTransform')
         tree = obj.read_typetree()
         require(tree['m_SizeDelta'] == {'x': item['source_width'], 'y': item['height']},
-                f"Caption dimensions changed: {item['id']}")
+                f'Caption dimensions changed: {item["id"]}')
         require(tree['m_AnchorMin'] == tree['m_AnchorMax'] == {'x': 0.5, 'y': 0.5},
-                'Expected centered suspension caption')
+                'Expected centered caption')
+        if 'pos_x' in item:
+            require(tree['m_AnchoredPosition']['x'] == item['source_pos_x'],
+                    f'Caption position changed: {item["id"]}')
+            tree['m_AnchoredPosition']['x'] = item['pos_x']
+        # A wider field removes mid-word wrapping; the left edge stays where it was.
         tree['m_SizeDelta']['x'] = item['width']
         patched = obj.save_typetree(tree)
         expected[(obj.assets_file.name, obj.path_id)] = patched
@@ -244,7 +249,8 @@ def main():
             changed = {n for n in output.namelist() if output.read(n) != source.read(n)}
             require(changed == replacements.keys(), "Unexpected changed APK entries")
         print(f"Verified: only {len(changes)} Unity bundles, catalog, Android string pool and "
-              "three layouts plus four IL2CPP display literals changed; DEX, libraries and remaining assets preserved byte-for-byte")
+              f"three layouts plus {len(runtime['strings'])} IL2CPP display literals changed; "
+              "DEX, libraries and remaining assets preserved byte-for-byte")
     print(f"Unsigned APK: {args.output}")
 
 

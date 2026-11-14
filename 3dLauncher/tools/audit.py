@@ -61,7 +61,7 @@ def main():
         with zipfile.ZipFile(ROOT / '3dLauncher_original.apk') as original:
             runtime_strings.verify(original.read(runtime_strings.PATH), apk.read(runtime_strings.PATH), runtime)
     print(f'Audit passed: all 136 entries in both tables, {checked} Unity UI text components, '
-          f'{len(android)} Android resources, three layouts and four runtime camping captions')
+          f'{len(android)} Android resources, three layouts and {len(runtime["strings"])} runtime display literals')
 
 
 if __name__ == '__main__':

@@ -33,5 +33,21 @@
     "source_width": 100,
     "width": 160,
     "height": 50
+  },
+  {
+    "bundle": "assets/aa/Android/carctrlmodule_assets_carctrlmodule/ui/chargewindow.bundle",
+    "id": 2728732834568010900,
+    "source_width": 108.94650268554688,
+    "source_pos_x": -115.9000015258789,
+    "pos_x": -60.37325286865234,
+    "width": 220,
+    "height": 33.10710144042969
+  },
+  {
+    "bundle": "assets/aa/Android/carctrlmodule_assets_carctrlmodule/ui/chargewindow.bundle",
+    "id": 1350976957700045972,
+    "source_width": 121.23860168457031,
+    "width": 280,
+    "height": 52.604000091552734
   }
 ]
