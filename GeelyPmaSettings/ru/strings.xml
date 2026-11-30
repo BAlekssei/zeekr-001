@@ -189,7 +189,7 @@
     <string name="commom_driving_mode_individualization_set">Индивидуальные настройки</string>
     <string name="common_access_point_mode">Точка доступа</string>
     <string name="common_accor_pop_matching_bluetooth_text">Код сопряжения отправлен, ожидание подтверждения от «%1$s»</string>
-    <string name="common_adjust_rear_mirror_tip1">Пожалуйста, используйте сенсорную панель на правой стороне руля для настройки зеркал.</string>
+    <string name="common_adjust_rear_mirror_tip1">Настройка — сенсорной панелью справа на руле</string>
     <string name="common_adjust_rear_mirror_tip2">Отрегулируйте зеркала кнопками на рулевом колесе</string>
     <string name="common_adjust_wheel_steer">Регулировка рулевого колеса</string>
     <string name="common_adjust_wheel_steer_tip3">Используйте сенсорную панель справа на руле для регулировки положения руля</string>
