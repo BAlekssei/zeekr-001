@@ -1,6 +1,8 @@
 # SystemUI — русификация статус-бара и календаря
 
-Прошивка **5.6d** (внутренняя версия PMA_V6.2.0.00, `smile_gvmq-userdebug 9 PQ1A.190105.004 528`).
+Прошивка **5.6.1** (внутренняя версия PMA_V6.2.4.00, `msmnile_gvmq-userdebug 9 PQ1A.190105.004 602`).
+Стоковые APK хранятся по версиям: `SystemUI_original_5.6d.apk` (PMA_V6.2.0.00, см. тег `fw-5.6d`),
+`SystemUI_original_5.6.1.apk`; `SystemUI_original.apk` — симлинк на актуальную.
 
 ## Что изменено
 

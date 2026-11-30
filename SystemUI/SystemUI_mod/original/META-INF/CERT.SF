@@ -1,6 +1,6 @@
 Signature-Version: 1.0
 Created-By: 1.0 (Android SignApk)
-SHA-256-Digest-Manifest: HL95+dLFs5O5hEa3hznEa6VzTSDwnfKOSYny7GQpnP4=
+SHA-256-Digest-Manifest: YchdvVaZUjQYq2sb8Ckw72HE/4UiL0FOnerOS+HJ+3o=
 X-Android-APK-Signed: 2, 3
 
 Name: AndroidManifest.xml
@@ -13595,5 +13595,5 @@ Name: res/xml/tuner_prefs.xml
 SHA-256-Digest: P87qcBiWSZ2DnlIdwUjBFNpn1MyFmA1LV+6wSyW6lHo=
 
 Name: resources.arsc
-SHA-256-Digest: SPQTGytmDllDMd1sYoeTTD0IyDIc6ld8YMnNfgiiQds=
+SHA-256-Digest: pG/zuj0OYa2FB9d0p4EOdKQONRwkcs4HC3CxEh+AFwY=
 

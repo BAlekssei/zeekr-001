@@ -158,7 +158,7 @@
     <string name="adas_word_comfort">Автоматическая комфортная подтяжка ремней безопасности</string>
     <string name="adas_zeekr_ad_nzp_text2">Я прочитал(а), понял(а) и полностью согласен(на) с условиями использования</string>
     <string name="adas_zeekrad_low">Экстренное торможение при движении задним ходом</string>
-    <string name="adas_zeekrad_nzp_intelligent_navigation">Расширенное у边жание в полосе</string>
+    <string name="adas_zeekrad_nzp_intelligent_navigation">Расширенное удержание в полосе</string>
     <string name="adas_zeekrad_nzp_intelligent_tip">На магистралях система автоматически перестраивается для обгона и держит дистанцию</string>
     <string name="adas_zeekrad_nzp_tolearn">Обучение</string>
     <string name="adas_zeekrad_park_assistance_long">Отображать предупреждения о препятствиях при парковке во избежание столкновения</string>
