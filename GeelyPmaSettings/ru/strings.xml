@@ -781,8 +781,8 @@
     <string name="common_list_option_i_temp_maintan">Рекомендуется включать, если температура на улице ниже 0°C или выше 40°C.</string>
     <string name="common_loading">Загрузка...</string>
     <string name="common_lock_feelback">Звуковой сигнал блокировки</string>
-    <string name="common_lock_fold_mirror">Складывать зеркала при блокировке</string>
-    <string name="common_look_up_show">Проекционный дисплей</string>
+    <string name="common_lock_fold_mirror">Складывать при блокировке</string>
+    <string name="common_look_up_show">HUD</string>
     <string name="common_massage">Массаж</string>
     <string name="common_measure">Расстояние</string>
     <string name="common_megaphone">Мегафон (Громкоговоритель)</string>
@@ -917,7 +917,7 @@
     <string name="common_position_main_info">Поднять щетки стеклоочистителей в вертикальное положение</string>
     <string name="common_position_mirror">Зеркала</string>
     <string name="common_position_mirror_fold">Складывать зеркала при закрытии авто</string>
-    <string name="common_position_mirror_tilt">Опускать зеркала при заднем ходе</string>
+    <string name="common_position_mirror_tilt">Опускать при заднем ходе</string>
     <string name="common_position_save">Сохранить как новое</string>
     <string name="common_position_sleep">Режим сна</string>
     <string name="common_position_unfold">Разложить зеркала</string>
