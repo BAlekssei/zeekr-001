@@ -982,7 +982,7 @@
     <string name="common_rest_mode_toast">Все окна закрыты, не спите в машине</string>
     <string name="common_rest_mode_warning">Предупреждение режима отдыха</string>
     <string name="common_rest_mode_warning_content">Использовать режим отдыха во время вождения небезопасно. Продолжить?</string>
-    <string name="common_reverse_mirror">Опускать зеркала при заднем ходе</string>
+    <string name="common_reverse_mirror">Опускать при заднем ходе</string>
     <string name="common_reverse_suppressor">Приглушение звука при заднем ходе</string>
     <string name="common_reverse_suppressor_tip">Автоматически снижать громкость медиа в режиме R</string>
     <string name="common_right_child_lock">Правый детский замок</string>
